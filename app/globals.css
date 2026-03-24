@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0B1426;
+  color: #F0EBE5;
+}
+
+/* Gold shimmer text */
+.shimmer-text {
+  background: linear-gradient(90deg, #C9A84C 0%, #E8D48A 40%, #C9A84C 60%, #C9A84C 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmerMove 3s linear infinite;
+}
+
+@keyframes shimmerMove {
+  0% { background-position: 200% center; }
+  100% { background-position: -200% center; }
+}
+
+/* Gradient divider */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, #D48B8B30, transparent);
+}
+
+/* Rose glow */
+.rose-glow {
+  box-shadow: 0 0 40px rgba(212, 139, 139, 0.15);
+}
+
+/* Gold border glow */
+.gold-glow {
+  box-shadow: 0 0 20px rgba(201, 168, 76, 0.2);
+}
+
+/* Teal glow */
+.teal-glow {
+  box-shadow: 0 0 30px rgba(79, 168, 201, 0.15);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #0B1426;
+}
+::-webkit-scrollbar-thumb {
+  background: #D48B8B40;
+  border-radius: 3px;
+}
+
+/* Focus ring */
+input:focus, button:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(212, 139, 139, 0.4);
+}
+
+/* Shimmer card gradient */
+.shimmer-card {
+  background: linear-gradient(135deg, #1a2540 0%, #0B1426 100%);
+  border: 1px solid #C9A84C30;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
